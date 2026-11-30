@@ -59,3 +59,25 @@ with one traversal order, the built-in loop is enough.
 
 - **Factory Method** lets subclasses choose which object to create.
 - **Iterator** uses it often: a collection creates the iterator that matches its structure.
+
+### Generator variant (TypeScript and Python)
+
+`iterators.ts` and `iterators.py` show the same idea with functions and `yield`. A generator
+function returns an object that is already an iterator, so no iterator class is needed:
+
+| Role in the class version | In `iterators.ts` / `iterators.py`                                            |
+| ------------------------- | ----------------------------------------------------------------------------- |
+| Iterator Interface        | Built in: `Generator` / `Iterator[Recipient]`                                 |
+| Concrete Iterators        | `emailRecipients`, `phoneRecipients` / `email_recipients`, `phone_recipients` |
+| Collection                | A plain array / list passed to the generator function                         |
+| Client                    | `main()`                                                                      |
+
+- `yield` hands one element to the caller and pauses the function. The local state is kept,
+  so there is no `index` field to maintain.
+- Calling the function runs none of its body; it runs only when the next element is requested,
+  by `next` or a `for` loop.
+- Because filtering is lazy, a recipient added before the loop finishes is still visited. The
+  class version copies the filtered list when the iterator is created, so it does not see it.
+- A generator can be traversed once. Call the function again to start over.
+- In TypeScript the function must be declared with `function*`; in Python any function that
+  contains `yield` is a generator.
