@@ -1,0 +1,103 @@
+{
+  "enabledPlugins": {
+    "code-writer@code-writer": true
+  },
+  "extraKnownMarketplaces": {
+    "code-writer": {
+      "source": {
+        "source": "github",
+        "repo": "VolodymyrTymets/code-writer-plugin"
+      }
+    }
+  },
+  "permissions": {
+    "defaultMode": "default",
+    "deny": [
+      "Read(./.env)",
+      "Read(./**/.env)",
+      "Read(./**/.env.*)",
+      "Read(!.env.example)",
+      "Read(!.env.sample)",
+      "Read(!.env.template)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/*.p8)",
+      "Read(./**/*.p12)",
+      "Read(./**/*.jks)",
+      "Read(./**/*.keystore)",
+      "Read(./**/*.mobileprovision)",
+      "Read(./**/id_rsa*)",
+      "Read(./**/*credentials*.json)",
+      "Read(./**/*service-account*.json)",
+      "Read(./**/.npmrc)",
+      "Read(./**/.netrc)",
+      "Read(./**/.pypirc)",
+      "Bash(gh pr merge:*)",
+      "Bash(gh pr review:*)",
+      "Bash(gh pr ready:*)",
+      "Bash(gh release create:*)",
+      "Bash(git push --force:*)",
+      "mcp__github__merge*",
+      "Bash(npm publish:*)",
+      "Bash(npm * publish)",
+      "Bash(npm * publish *)",
+      "Bash(pnpm publish:*)",
+      "Bash(pnpm * publish)",
+      "Bash(pnpm * publish *)",
+      "Bash(yarn publish:*)",
+      "Bash(yarn * publish)",
+      "Bash(yarn * publish *)",
+      "Bash(bun publish:*)",
+      "Bash(bun * publish)",
+      "Bash(bun * publish *)",
+      "Bash(twine upload:*)",
+      "Bash(twine * upload)",
+      "Bash(twine * upload *)",
+      "Bash(uv publish:*)",
+      "Bash(uv * publish)",
+      "Bash(uv * publish *)",
+      "Bash(poetry publish:*)",
+      "Bash(poetry * publish)",
+      "Bash(poetry * publish *)"
+    ],
+    "allow": [
+      "Read(./**)",
+      "Grep",
+      "Glob",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git switch:*)",
+      "Bash(git commit:*)",
+      "Bash(git fetch:*)",
+      "Bash(git stash:*)",
+      "Bash(npm ci:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run format:check:*)",
+      "Bash(uv sync --locked:*)",
+      "Bash(uv run ruff check:*)",
+      "Bash(uv run ruff format --check:*)",
+      "Bash(npx tsx src/*)",
+      "Bash(uv run src/*)",
+      "mcp__context7__*",
+      "mcp__serena__*"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(gh pr create:*)",
+      "Bash(gh issue:*)",
+      "Bash(npm install:*)",
+      "Bash(uv add:*)",
+      "Bash(pip install:*)",
+      "Edit(package.json)",
+      "Edit(pyproject.toml)",
+      "Edit(.github/workflows/**)",
+      "Edit(CLAUDE.md)",
+      "Edit(.claude/**)",
+      "mcp__github__create*",
+      "mcp__github__update*"
+    ]
+  }
+}

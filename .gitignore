@@ -6,3 +6,5 @@ __pycache__/
 dist/
 .idea/
 .serena/
+.claude/settings.local.json
+.claude/.state/
